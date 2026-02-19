@@ -1,0 +1,35 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+
+body { font-family: sans-serif; background-color: #f4f1ea; overflow-x: hidden; }
+.navbar { background: #2c3e50; color: white; padding: 15px; display: flex; justify-content: space-between; }
+.navbar a { color: #f1c40f; text-decoration: none; }
+
+.fancy-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #8e44ad;
+    margin-bottom: 30px;
+}
+
+
+.book-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 50px;
+    background: white;
+}
+
+
+.long-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    column-count: 3;
+    column-gap: 40px;
+    column-rule: 1px solid #ddd;
+}
+
